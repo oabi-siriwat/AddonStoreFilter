@@ -1,5 +1,7 @@
 # Add-on store Filter
 
+[อ่านภาษาไทย](README.th.md)
+
 - Author: Oabi Siriwat
 - NVDA compatibility: 2024.1 and later (last tested with 2026.3)
 - Download: https://github.com/oabi-siriwat/AddonStoreFilter/releases/latest/download/AddonStoreFilter.nvda-addon
@@ -91,7 +93,7 @@ Go to **NVDA Menu, Preferences, Input gestures**, and open the **Add-on store Fi
 
 ## Updates
 
-When NVDA starts, the add-on quietly checks GitHub for a newer version. If there is one, it asks whether to download and install it. You can also press Check for update in the settings.
+When NVDA starts, the add-on quietly checks GitHub for a newer version. If there is one, it asks whether to download and install it. You can also press Check for update in the settings. Before an update is installed, a window shows what is new in that version.
 
 ## Changelog
 
