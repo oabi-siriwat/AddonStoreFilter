@@ -3,7 +3,7 @@
 [อ่านภาษาไทย](README.th.md)
 
 - Author: Oabi Siriwat
-- NVDA compatibility: 2024.1 and later (last tested with 2026.3)
+- NVDA compatibility: 2024.3 and later (last tested with 2026.3)
 - Download: https://github.com/oabi-siriwat/AddonStoreFilter/releases/latest/download/AddonStoreFilter.nvda-addon
 
 Add-on store Filter makes the NVDA Add-on Store quicker to use. Press one key in the add-on list to hear one detail of the selected add-on, without going to the Other Details box. You can also choose which details NVDA speaks while you move through the add-on list, and in which order.
@@ -23,8 +23,18 @@ These keys work in the add-on list of the Add-on Store: the number keys above th
 - **9:** Minimum NVDA version. Example: Minimum NVDA version. 2026.3
 - **0:** Last tested NVDA version. Example: Last tested NVDA version. 2026.3.1
 - **- (minus):** Other Details: everything in the store's Other Details box, such as publisher, ID, links, license and VirusTotal results. It also works when that box is hidden. The minus key works with any keyboard layout, for example Thai.
+- **Delete:** removes the selected add-on, like Remove in the context menu. NVDA asks first. With several add-ons selected, it removes them all. If the add-on cannot be removed, for example because it is not installed, you hear "Cannot be removed".
 
 If the add-on has no value for a detail, you hear "none". Dates use your Windows date format.
+
+## Selecting several add-ons
+
+You can select several add-ons in the list, then press Delete or open the context menu to act on all of them at once.
+
+- **Add-ons next to each other:** hold Shift and press Down or Up Arrow.
+- **Add-ons apart from each other:** hold Control and press Down or Up Arrow to move, then press Control+Space to select or unselect an add-on.
+
+When you remove several, NVDA asks about each one; a check box in the question uses the same answer for the rest. Pressing an arrow key without Shift or Control selects only one add-on again.
 
 ## Switching tabs from the add-on list
 
@@ -97,6 +107,15 @@ When NVDA starts, the add-on quietly checks GitHub for a newer version. If there
 
 ## Changelog
 
+### v1.7
+
+- New: press Delete in the add-on list to remove the selected add-on. NVDA asks first. You can select several: Shift+Arrow for add-ons next to each other, or Control+Arrow and Control+Space for ones apart.
+- Bug fixes.
+
+### v1.6
+
+- Before an update is installed, a "What's new" window shows what changed in that version, with the buttons Update and Not now.
+- The add-on and its manual are in Thai when NVDA's language is Thai.
 ### v1.5
 
 - On tabs where the store has no Enabled/disabled or Include incompatible add-ons box, their submenu now says where the box is: "(Only on the Installed tabs)" or "(Only on the Available and Updatable tabs)".
