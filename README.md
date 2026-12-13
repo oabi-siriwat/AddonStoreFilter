@@ -107,6 +107,10 @@ When NVDA starts, the add-on quietly checks GitHub for a newer version. If there
 
 ## Changelog
 
+### v1.8
+
+- Bug fixes.
+
 ### v1.7
 
 - New: press Delete in the add-on list to remove the selected add-on. NVDA asks first. You can select several: Shift+Arrow for add-ons next to each other, or Control+Arrow and Control+Space for ones apart.
